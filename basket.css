@@ -1,0 +1,630 @@
+@font-face {
+    font-family: "Nadenka";
+    src: url("Nadenka.otf") format("opentype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 120%;
+}
+
+body {
+    background-color: #D5D1FA;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+h2,
+h3,
+p {
+    font-family: "Nadenka", sans-serif;
+}
+
+h2 {
+    color: white;
+    font-size: 36px;
+}
+
+h3 {
+    color: white;
+    font-size: 24px;
+}
+
+p {
+    color: white;
+}
+
+/* ---------- HEADER ---------- */
+
+.header {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.header_flowers {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    display: block;
+}
+
+.header-container {
+    width: 100%;
+    padding: 30px 0;
+    background-color: #8075EF;
+    text-align: center;
+    font-family: "Nadenka", sans-serif;
+}
+
+.logo-title {
+    position: relative;
+    display: inline-block;
+}
+
+.crown {
+    position: absolute;
+    width: 61px;
+    height: 46px;
+    top: -25px;
+    left: -12px;
+}
+
+.header h1 {
+    color: white;
+    font-size: 77px;
+    position: relative;
+    top: 18px;
+}
+
+.decor {
+    position: absolute;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.decor-1 {
+    width: 290px;
+    left: -40px;
+    top: 120px;
+}
+
+.decor-1-right {
+    width: 328px;
+    right: 63px;
+    top: -200px;
+}
+
+/* ---------- BODY / MAIN ---------- */
+
+
+
+/* ---------- SIDEBAR ---------- */
+
+.sidebar {
+    position: absolute;
+    top: 259px;
+    left: 35px;
+    width: 129px;
+    height: 483px;
+    background-color: #8075EF;
+    display: flex;
+    justify-content: center;
+}
+
+.sidebar-inner {
+    width: 88px;
+    background-color: #D5D1FA;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+}
+
+
+
+
+.sidebar-item,
+.sidebar-item1,
+.sidebar-item2,
+.sidebar-item3 {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sidebar-item img {
+    position: relative;
+    width: 50px;
+    z-index: 2;
+    top: -31px;
+}
+
+.bg-decor {
+    background: #8075EF;
+    border-radius: 60px 60px 0 0;
+    width: 69px;
+    height: 67px;
+    position: absolute;
+    top: -20px;
+    z-index: 1;
+}
+
+.sidebar-decoration_item {
+    width: 100%;
+    height: 8px;
+    background: #8075EF;
+    position: relative;
+    top: -31px;
+    margin: -16px;
+    padding: 0px;
+}
+
+
+.bg-item {
+    position: absolute;
+    top: -21px;
+    width: 66px;
+    height: 65px;
+    background: #8075EF;
+    border-radius: 8px;
+    z-index: 1;
+    border: 2px solid #000;
+    box-shadow: inset 2px 6px 4px rgba(0, 0, 0, 0.25);
+}
+
+.sidebar-item1 img, 
+.sidebar-item2 img {
+    position: relative;
+    z-index: 2;
+    width: 42px;
+    top: -28px;
+    margin: 8px;
+}
+
+.sidebar-item3 img {
+    position: relative;
+    z-index: 2;
+    width: 36px;
+    top: -27px;
+}
+
+
+.sidebar-decoration_item::before {
+    content: "";
+    position: absolute;
+
+    width: 88px;
+    height: 10px;
+
+    background: #8075EF;
+
+    bottom: 0;          /* ВАЖНО — прижимаем к иконкам */
+    left: 0;
+
+}
+
+
+
+
+
+.sidebar-link{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-decoration:none;
+}
+
+
+
+
+.sidebar-text {
+    margin-top: 6px;
+    font-family: "Nadenka";
+    font-size: 24px;
+    color: #8075EF;
+    line-height: 1;
+}
+
+.sidebar-link span {
+    position: relative;
+    top: -36px;
+    font-size: 21px;
+    color: #8075EF;
+    font-family: "Nadenka";
+}
+
+.sidebar-link:hover span{
+    color:white;
+}
+
+
+
+
+
+/* ---------- FOOTER ---------- */
+
+.footer-content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #8075EF;
+    border-radius: 40px 15px 40px 15px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact {
+    margin-top: 10px;
+    font-size: 28px;
+}
+
+.footer-decor-left,
+.footer-decor-right {
+    position: absolute;
+    width: 113px;
+    top: -17px;
+    pointer-events: none;
+}
+
+.footer-decor-left {
+    left: 5px;
+}
+
+.footer-decor-right {
+    right: 5px;
+    top: -18px;
+    transform: scaleX(-1);
+}
+
+.footer-content2 {
+    margin: 0;
+    padding: 0;
+}
+
+.footer-content3 {
+    width: 100%;
+    padding: 20px 0;
+    background-color: #8075EF;
+    display: flex;
+    justify-content: center;
+}
+
+.flowers2 {
+    width: 100%;
+    height: auto;
+    max-width: 5000px;
+}
+
+.panel-bar,
+.panel-bar_payment{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 180px;
+    height: 70px;
+
+    background: #8075EF;
+    border-radius: 47px 11px 47px 11px;
+}
+
+.panel-bar{
+    width:180px;
+    height:70px;
+}
+
+
+.main{
+    flex:1;
+    margin-top:60px;
+    padding-bottom:60px;
+}
+
+
+.basket-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.icon-bar{
+    display: flex;
+    flex-direction: row; /* можно вообще не писать, row стоит по умолчанию */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon_bar{
+    width: 42px;
+    height: 42px;
+}
+
+.icon_bar_main-payment{
+    width: 52px;
+    height: auto;
+
+}
+
+/* ---------- КОРЗИНА: СПИСОК ТОВАРОВ ---------- */
+
+.panel-bar-items{
+
+}
+
+.basket-list{
+    width:100%;
+    max-width:900px;
+    margin:50px auto 0;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+.basket-empty {
+    text-align: center;
+    font-size: 35PX;
+    color: #8075EF;
+}
+
+.basket-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #8075EF;
+    border-radius: 16px;
+    padding: 12px 20px;
+}
+
+.basket-item-img {
+    width: 190px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.basket-item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.basket-item-info h3 {
+    font-size: 48px;
+}
+
+.basket-item-info span {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 25px;
+    font-family: "Nadenka", sans-serif;
+}
+
+.basket-item-price {
+    font-family: "Nadenka", sans-serif;
+    color: white;
+    font-size: 48px;
+    white-space: nowrap;
+}
+
+.basket-item-remove {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.basket-item-remove:hover {
+    opacity: 1;
+}
+
+
+.basket-total{
+    width:100%;
+    max-width:900px;
+    margin:40px auto;
+    text-align:center;
+    font-size: 35px;
+    font-family: Nadenka;
+    color: #8075EF;
+}
+
+
+.icon-button{
+    background:none;
+    border:none;
+    cursor:pointer;
+}
+
+.city-select{
+    display:none;
+    margin-top:10px;
+    padding:8px;
+    border-radius:10px;
+    font-family:"Nadenka";
+    font-size:18px;
+    background-color: #D5D1FA;
+    color: white;
+}
+
+.city-select.active{
+    display:block;
+}
+
+
+
+
+
+
+
+
+
+.payment-modal{
+
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.5);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:1000;
+}
+
+.payment-modal.active{
+    display:flex;
+}
+
+.payment-window{
+
+    width:450px;
+
+    background:#8075EF;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    color:white;
+}
+
+.payment-window h2{
+    margin-bottom:25px;
+}
+
+.payment-sum{
+
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+.payment-method{
+
+    color: #361269;
+
+    font-family: Nadenka;
+
+    background-color: #D5D1FA;
+
+    width:100%;
+    height:45px;
+
+    border-radius:10px;
+
+    margin-bottom:25px;
+
+    font-size:18px;
+}
+
+#payButton{
+
+    font-family: Nadenka;
+
+    width:100%;
+    height:50px;
+
+    background:#361269;
+
+    border:none;
+
+    border-radius:12px;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    margin-bottom:15px;
+}
+
+#closePayment{
+
+    font-family: Nadenka;
+
+    width:100%;
+    height:45px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+}
+
+
+
+.icon-item {
+    width: 87px;
+    height: auto;
+    align-items: center;
+}
+
+
+
+.flowers2 {
+    position: relative;
+    right: 268px;
+    width: 100%;
+    height: auto;
+    max-width: 5000px;
+}
+
+.flowers3 {
+    width: 100%;
+    position: relative;
+    height: auto;
+    max-width: 5000px;
+    left: 269px;
+}
+
+.footer-decoration{
+    position: relative;
+    
+
+}
+
+.footer-content3{
+    position: relative;
+    width:100%;
+}
+
+.footer-bg{
+    width:100%;
+    display:block;
+}
+
+.social-media{
+    position:absolute;
+    left:49%;
+    bottom:40px;
+
+    transform:translateX(-50%);
+    transition: 0.2s;
+
+    display:flex;
+    gap:30px;
+}

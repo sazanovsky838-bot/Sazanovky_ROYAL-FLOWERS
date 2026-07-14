@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ROYAL FLOWERS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="catalog.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <img class="decor decor-1" src="./img/decoration1.png" alt="">
+    <img class="decor decor-1-right" src="./img/decoration1_right.png" alt="">
+    <img class="header_flowers" src="./img/flowers.png" alt="цветы">
+
+    <div class="header-container">
+        <div class="logo-title">
+            <img class="crown" src="./img/crown.svg" alt="">
+            <h1>ROYAL FLOWERS</h1>
+        </div>
+    </div>
+</header>
+
+<aside class="sidebar">
+    <div class="sidebar-inner">
+
+        <a href="index.html" class="sidebar-link">
+        <div class="sidebar-item"> 
+            <img src="./img/logo.svg" alt="">
+            <div class = bg-decor></div>
+        </div>
+        </a>
+        
+
+        <div class ="sidebar-decoration_item"></div>
+        
+        <a href="index.html" class="sidebar-link">
+            <div class="sidebar-item1">
+                <div class="bg-item"></div>
+                <img src="./img/icon1.svg" alt="">
+            </div>
+            <span class="sidebar-text">КАТАЛОГ</span>
+        </a>
+        
+        <div class ="sidebar-decoration_item"></div>
+
+
+        <a href="" class="sidebar-link" > 
+            <div class="sidebar-item2">
+            <div class="bg-item"></div>
+            <img src="./img/icon2.svg" alt="">
+        </div>
+        <span class="sidebar-text"> АКЦИИ </span>
+        </a>
+        
+        
+
+        <div class ="sidebar-decoration_item"></div>
+        
+        <a href="basket.html" class="sidebar-link" > 
+        <div class="sidebar-item3">
+            <div class="bg-item"></div>
+            <img src="./img/icon3.svg" alt="">
+        </div>
+        <span class="sidebar-text"> КОРЗИНА </span>
+        </a>
+
+        <div class ="sidebar-decoration_item"></div>
+
+        <div class="sidebar-item">
+            <div class="bg-decor"></div>
+            <img src="./img/logo.svg" alt="">
+        </div>
+
+        <div class="sidebar-decoration_item"></div>
+        
+    </div>
+</aside>
+
+
+<main class="main">
+
+    <div class="filter-panel">
+        <button class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    <div class="filter-content" id="filterContent">
+        <select id="typeFilter">
+            <option value="all">Все виды</option>
+            <option value="Тюльпаны">Тюльпаны</option>
+            <option value="Розы">Розы</option>
+            <option value="Гибикус">Гибикус</option>
+            <option value="Мак">Мак</option>
+            <option value="Сакура">Сакура</option>
+            <option value="Пионы">Пионы</option>
+        </select>
+        
+        <select id="countryFilter">
+            <option value="all">Все страны</option>
+            <option value="Нидерланды">Нидерланды</option>
+            <option value="Англия">Англия</option>
+            <option value="Румыния">Румыния</option>
+            <option value="Польша">Польша</option>
+            <option value="Молдавия">Молдавия</option>
+            <option value="Германия">Германия</option>
+            <option value="Гаити">Гаити</option>
+            <option value="Япония">Япония</option>
+            <option value="Китай">Китай</option>
+            <option value="Испания">Испания</option>
+        </select>
+        
+        <select id="priceFilter">
+            <option value="all">По категориям</option>
+            <option value="cheap">до 2500 ₽</option>
+            <option value="middle">2500 - 4000 ₽</option>
+            <option value="expensive">от 4000 ₽</option>
+        </select>
+
+
+
+
+    </div>
+    </div>
+    
+
+    <section class="products">
+        <div class="main-theme">
+            <article class="product-card_list">
+
+                <div class="flower-card" data-name ="Тюльпаны" data-country="Нидерланды" data-price="3000">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3>Тюльпаны</h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/tulpanus.png">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span>Нидерланды</span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 3000 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Свежие яркие тюльпаны из Нидерландов.</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Нидерланды </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 3000 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+                <div class="flower-card" data-name="Тюльпаны" data-country="Испания" data-price="2900">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3>Тюльпаны</h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/spain.webp">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Испания </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 2900 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p>Тюльпаны из солнечной Испании специально для вас!</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Испания </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 2900 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="flower-card" data-name="Розы" data-country="Англия" data-price="10 000">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3> Розы </h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/england.jpg">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Англия </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 10 000 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p>Благородные английские розы для настоящих леди</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Англия </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 10000 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                 <div class="flower-card" data-name="Розы" data-country="Китай" data-price="5000">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3> Розы </h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/china_rose.webp">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Китай </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 5000 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Яркие китайские розы из уезда Юйтянь</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Китай </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 5000 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="flower-card" data-name="Гибикус" data-country="Гаити" data-price="6700">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3> Гибикус </h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/gibikus.webp">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Гаити </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 6700 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Экзотика островов для вашего дома! </p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Китай </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 6700 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="flower-card" data-name="Сакура" data-country="Япония" data-price="7000">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3> Сакура </h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/sacura.jpg">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Япония </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 7000 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Весеняя этетика Азии круглый год! </p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Япония </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 7000 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flower-card" data-name="Мак" data-country="Польша" data-price="3900">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3> Мак </h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/mak.webp">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Польша </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 3900 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Красота и простота во всем!</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Мак </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 3900 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="flower-card" data-name="Мак" data-country="Германия" data-price="5900">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3> Мак </h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/mak.webp">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Германия </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 5900 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Красота и простота во всем!</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Мак </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 3900 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="flower-card" data-name="Пионы" data-country="Румыния" data-price="2500">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3>Пионы</h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/romain.jpg">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Румыния </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 2500 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Нежные румынские пионы для ярких и индивидульных!</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Румыния </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 2500 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="flower-card" data-name="Пионы" data-country="Молдавия" data-price="2000">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3>Пионы</h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/moldavia.jpg">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Молдавия </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 2000 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Молдавские пионы для тех, кто хочет чего-то уютного и домашенго </p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Молдавия </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 2000 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flower-card" data-name="Летние ромашки" data-country="Россия" data-price="1500">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3>Летние ромашки</h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/summer_romash.jpg">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Россия </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 1500 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Простые и красивые летние ромашки для простой русской души! </p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Россия </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 1500 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="flower-card" data-name="Солнечный Гелиополис" data-country="Египет" data-price="2500">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3>Солнечный Гелиополис</h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/geloipolis.webp">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Египет </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 2900 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Каирский кусочек солца у вас на подоконике!</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Египет </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 2500 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flower-card" data-name="Хризантемы" data-country="Япония" data-price="2000">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3>Хризантемы</h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/chrizantema.jpg">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Япония </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 2000 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Пестрые азиатские цветы по доступной цене!</p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Япония </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 2500 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flower-card" data-name="Альстромерия" data-country="Перу" data-price="2700">
+                    <div class="card-inner">
+                        <div class="card-face card-front">
+                            <h3>Альстромерия</h3>
+
+                            <div class="image-box">
+                                <img class = "flower-img" src = "./img/alstromeria.jpg">
+                            </div>
+
+                            <div class="card-bottom">
+                                <span> Перу </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                  
+                                </button>
+                                <span class="price"> 2700 ₽</span>
+                            </div>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <h3>О товаре</h3>
+                            <div class="description-box">
+                                <p> Необычные латиносы для необычного вечера! </p>
+                            </div>
+                            <div class="card-bottom">
+                                <span> Перу </span>
+                                <button class="flower-btn" type="button">
+                                    <div class="group-118">
+                                    <div class="group-8">
+                                        <div class="ellipse-47"></div>
+                                        <div class="ellipse-48"></div>
+                                        <div class="ellipse-50"></div>
+                                        <div class="ellipse-51"></div>
+                                        <div class="ellipse-53"></div>
+                                    </div>
+                                    <div class="ellipse-55"></div>
+                                </div>
+                                </button>
+                                <span class="price"> 2700 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    
+
+    
+
+    <div class="footer-content2">
+
+       
+    </div>
+
+    <div class="footer-content3">
+        <img class="flowers2" src="./img/flowes2.svg" alt="цветы">
+
+        <img class="flowers3" src="./img/flowes2.svg" alt="цветы">
+
+
+        <div class="social-media">
+            
+            <a href="https://vk.com/sazanovdigital18" target="_blank">
+                <img src="./img/icon-item.png" alt="VK">
+            </a>
+
+            <a href="https://github.com/sazanovsky838-bot/saza" target="_blank">
+                <img src="./img/github.png" alt="Github">
+            </a>
+            
+            <a href="https://t.me/sazanovsky" target="_blank">
+                <img src="./img/telegram.png" alt="Telegram">
+            </a>
+            
+            
+
+</div>
+        
+    </div>
+
+</footer>
+
+</body>
+</html>

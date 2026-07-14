@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ROYAL FLOWERS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="basket.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <img class="decor decor-1" src="./img/decoration1.png" alt="">
+    <img class="decor decor-1-right" src="./img/decoration1_right.png" alt="">
+    <img class="header_flowers" src="./img/flowers.png" alt="цветы">
+
+    <div class="header-container">
+        <div class="logo-title">
+            <img class="crown" src="./img/crown.svg" alt="">
+            <h1>ROYAL FLOWERS</h1>
+        </div>
+    </div>
+</header>
+
+<aside class="sidebar">
+    <div class="sidebar-inner">
+
+        <a href="index.html" class="sidebar-link">
+            <div class="sidebar-item"> 
+            <img src="./img/logo.svg" alt="">
+            <div class = bg-decor></div>
+            </div>
+        </a>
+        
+
+        <div class ="sidebar-decoration_item"></div>
+        
+        <a href="catalog.html" class="sidebar-link">
+            <div class="sidebar-item1">
+                <div class="bg-item"></div>
+                <img src="./img/icon1.svg" alt="">
+            </div>
+            <span class="sidebar-text">КАТАЛОГ</span>
+        </a>
+        
+        <div class ="sidebar-decoration_item"></div>
+
+
+        <a href="" class="sidebar-link" > 
+            <div class="sidebar-item2">
+            <div class="bg-item"></div>
+            <img src="./img/icon2.svg" alt="">
+        </div>
+        <span class="sidebar-text"> АКЦИИ </span>
+        </a>
+        
+        
+
+        <div class ="sidebar-decoration_item"></div>
+        
+        <a href="" class="sidebar-link" > 
+        <div class="sidebar-item3">
+            <div class="bg-item"></div>
+            <img src="./img/icon3.svg" alt="">
+        </div>
+        <span class="sidebar-text"> КОРЗИНА </span>
+        </a>
+
+        <div class ="sidebar-decoration_item"></div>
+
+        <div class="sidebar-item">
+            <div class="bg-decor"></div>
+            <img src="./img/logo.svg" alt="">
+        </div>
+
+        <div class="sidebar-decoration_item"></div>
+        
+    </div>
+</aside>
+
+
+<main class="main">
+    
+    
+    <div class="basket-header">
+
+        <div class="panel-bar">
+            <div class="icon-bar">
+                <img class="icon_bar" src="./img/cleaner.svg" id="clearBasket" alt="Очистить корзину">
+            </div>
+        </div>
+
+        <div class="panel-bar_payment">
+            <img class="icon_bar_main-payment" src="./img/payment.svg">
+        </div>
+
+       <div class="panel-bar">
+        <button id="locationBtn" class="icon-button">
+            <img class="icon_bar" src="./img/location.svg" alt="Выбрать город">
+        </button>
+        
+        <select id="citySelect" class="city-select">
+            <option value="">Выберите город</option>
+            <option>Москва</option>
+            <option>Санкт-Петербург</option>
+            <option>Казань</option>
+            <option>Екатеринбург</option>
+            <option>Новосибирск</option>
+            <option>Луганск</option>
+        </select>
+
+        </div>
+
+    </div>
+    <div class="basket-total"></div>
+
+    <div class="basket-list"></div>
+</main>
+
+
+<!-- ОКНО ОПЛАТЫ -->
+
+<div class="payment-modal" id="paymentModal">
+
+    <div class="payment-window">
+
+        <h2>Оплата заказа</h2>
+
+        <p class="payment-sum">
+            Итого:
+            <span id="paymentTotal">0 ₽</span>
+        </p>
+
+        <select class="payment-method">
+            <option>Банковская карта</option>
+            <option>СБП</option>
+            <option>Наличными при получении</option>
+        </select>
+
+        <button id="payButton">
+            Оплатить
+        </button>
+
+        <button id="closePayment">
+            Закрыть
+        </button>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+    
+
+    
+
+    <div class="footer-content2">
+
+       
+    </div>
+
+    <div class="footer-content3">
+        <img class="flowers2" src="./img/flowes2.svg" alt="цветы">
+
+        <img class="flowers3" src="./img/flowes2.svg" alt="цветы">
+
+
+        <div class="social-media">
+            
+            <a href="https://vk.com/sazanovdigital18" target="_blank">
+                <img src="./img/icon-item.png" alt="VK">
+            </a>
+
+            <a href="https://github.com/sazanovsky838-bot/saza" target="_blank">
+                <img src="./img/github.png" alt="Github">
+            </a>
+            
+            <a href="https://t.me/sazanovsky" target="_blank">
+                <img src="./img/telegram.png" alt="Telegram">
+            </a>
+            
+            
+
+</div>
+        
+    </div>
+
+</footer>
+
+</body>
+</html>
